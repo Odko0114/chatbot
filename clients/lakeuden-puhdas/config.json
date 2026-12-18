@@ -1,0 +1,38 @@
+{
+  "businessName": "Lakeuden Puhdas Oy",
+  "ownerName": "Sanna Mäkelä",
+  "ownerEmail": "sanna@lakeudenpuhdas.example",
+  "brandColor": "#1a7f5a",
+  "allowedDomains": [
+    "lakeudenpuhdas.example",
+    "www.lakeudenpuhdas.example"
+  ],
+  "defaultLanguage": "fi",
+  "greeting": {
+    "fi": "Hei! 👋 Olen Lakeuden Puhtaan avustaja. Voin kertoa palveluistamme ja hinnoista tai ottaa tarjouspyynnön vastaan. Miten voin auttaa?",
+    "sv": "Hej! 👋 Jag är Lakeuden Puhdas assistent. Jag kan berätta om våra tjänster och priser eller ta emot en offertförfrågan. Hur kan jag hjälpa?",
+    "en": "Hi! 👋 I'm Lakeuden Puhdas's assistant. I can tell you about our services and prices, or take a quote request. How can I help?"
+  },
+  "bookingLink": "",
+  "privacyPolicyUrl": "https://lakeudenpuhdas.example/tietosuoja",
+  "monthlyMessageLimit": 2000,
+  "contact": {
+    "phone": "040 123 4567",
+    "email": "info@lakeudenpuhdas.example"
+  },
+  "demo": {
+    "isFictional": true,
+    "tagline": "Siivouspalvelut Seinäjoella ja Etelä-Pohjanmaalla",
+    "address": "Kauppakatu 12, 60100 Seinäjoki",
+    "intro": "Kotisiivoukset, muuttosiivoukset ja ikkunanpesut Seinäjoella ja lähikunnissa. Paikallinen, luotettava ja vastuuvakuutettu – jo vuodesta 2016.",
+    "heroImage": "",
+    "logo": "",
+    "businessId": "",
+    "highlights": [
+      "Kotitalousvähennyskelpoinen",
+      "Vastuuvakuutettu",
+      "Ympäristömerkityt pesuaineet",
+      "Perustettu 2016"
+    ]
+  }
+}

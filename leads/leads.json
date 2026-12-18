@@ -1,0 +1,9 @@
+{
+ "updated": "2026-12-01T08:00:00.000Z",
+ "note": "Fictional sample data. The real lead list is not public.",
+ "companies": {
+  "1234567-8": { "businessId": "1234567-8", "name": "Esimerkki Siivous Oy", "line": "Siivous", "lineCode": "81210", "form": "Osakeyhtiö", "city": "Seinäjoki", "website": "https://siivous.example", "email": "info@siivous.example", "registered": "2015-03-01", "status": "new", "foundAt": "2026-11-11", "siteOk": true, "noWebsite": false, "checkedAt": "2026-11-11", "ready": true },
+  "2345678-9": { "businessId": "2345678-9", "name": "Malli Maalaus Oy", "line": "Maalaus", "lineCode": "43341", "form": "Osakeyhtiö", "city": "Vaasa", "website": "https://maalaus.example", "email": "info@maalaus.example", "registered": "2018-06-12", "status": "new", "foundAt": "2026-11-12", "siteOk": true, "noWebsite": false, "checkedAt": "2026-11-12", "ready": true },
+  "3456789-0": { "businessId": "3456789-0", "name": "Testi Remontti Oy", "line": "Rakentaminen", "lineCode": "43390", "form": "Osakeyhtiö", "city": "Tampere", "website": "", "registered": "2020-01-20", "status": "new", "foundAt": "2026-11-13", "siteOk": false, "noWebsite": true, "checkedAt": "2026-11-13", "ready": false }
+ }
+}

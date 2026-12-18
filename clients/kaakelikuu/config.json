@@ -1,0 +1,92 @@
+{
+  "businessName": "Kaakelikuu Oy",
+  "ownerName": "Jari Kivimaa",
+  "ownerEmail": "jari@kaakelikuu.example",
+  "brandColor": "#0f6475",
+  "allowedDomains": [
+    "kaakelikuu.example",
+    "www.kaakelikuu.example"
+  ],
+  "defaultLanguage": "fi",
+  "greeting": {
+    "fi": "Hei! 👋 Olen Kaakelikuun avustaja. Kerron mielelläni kylpyhuoneremonttien hinnoista ja aikatauluista, tai varaan sinulle ilmaisen arviokäynnin. Miten voin auttaa?",
+    "sv": "Hej! 👋 Jag är Kaakelikuus assistent. Jag berättar gärna om priser och tidtabeller för badrumsrenoveringar, eller bokar ett gratis bedömningsbesök åt dig. Hur kan jag hjälpa?",
+    "en": "Hi! 👋 I'm Kaakelikuu's assistant. I can tell you about bathroom renovation prices and schedules, or book you a free assessment visit. How can I help?"
+  },
+  "quickReplies": {
+    "fi": [
+      "Paljonko kylpyhuoneremontti maksaa?",
+      "Kuinka kauan remontti kestää?",
+      "Haluan ilmaisen arviokäynnin"
+    ],
+    "sv": [
+      "Vad kostar en badrumsrenovering?",
+      "Hur länge tar renoveringen?",
+      "Jag vill ha ett gratis bedömningsbesök"
+    ],
+    "en": [
+      "How much is a bathroom renovation?",
+      "How long does it take?",
+      "I want a free assessment visit"
+    ]
+  },
+  "bookingLink": "",
+  "privacyPolicyUrl": "https://kaakelikuu.example/tietosuoja",
+  "monthlyMessageLimit": 2000,
+  "contact": {
+    "phone": "040 000 1200",
+    "email": "info@kaakelikuu.example"
+  },
+  "demo": {
+    "isFictional": true,
+    "tagline": "Kylpyhuoneremontit avaimet käteen Seinäjoella",
+    "intro": "Suunnittelemme ja toteutamme kylpyhuone-, sauna- ja WC-remontit alusta loppuun. Sertifioitu vedeneristys ja 2 vuoden työtakuu.",
+    "address": "Teollisuustie 8, 60100 Seinäjoki",
+    "heroImage": "hero.jpg",
+    "logo": "logo.png",
+    "businessId": "",
+    "priceCard": [
+      {
+        "label": "Kylpyhuone, kerrostalo",
+        "price": "13 000–19 000 €"
+      },
+      {
+        "label": "Kylpyhuone, omakotitalo",
+        "price": "17 000–28 000 €"
+      },
+      {
+        "label": "Saunaremontti",
+        "price": "7 000–15 000 €"
+      },
+      {
+        "label": "WC-remontti",
+        "price": "4 000–7 500 €"
+      }
+    ],
+    "highlights": [
+      "Ilmainen arviokäynti",
+      "Sertifioitu vedeneristäjä",
+      "2 vuoden työtakuu",
+      "Kotitalousvähennyskelpoinen"
+    ],
+    "gallery": [
+      {
+        "image": "work-1.jpg",
+        "caption": "Kerrostalon kylpyhuone – Seinäjoen keskusta, 4,5 m²"
+      },
+      {
+        "image": "work-2.jpg",
+        "caption": "Omakotitalon kylpyhuone – Ilmajoki, 7 m²"
+      },
+      {
+        "image": "work-3.jpg",
+        "caption": "Rivitalon kylpyhuone – Lapua, 5 m²"
+      }
+    ],
+    "about": {
+      "image": "planning.jpg",
+      "title": "Yksi tekijä, alusta loppuun",
+      "text": "Kaakelikuu on seinäjokelainen remonttiyritys, joka on keskittynyt kylpyhuoneisiin, saunoihin ja WC-tiloihin vuodesta 2014.\nSaat yhden yhteyshenkilön koko remontin ajaksi. Hoidamme suunnittelun, aikataulun, vedeneristyksen ja laatoituksen sekä putki- ja sähkötyöt pitkäaikaisten kumppaniemme kanssa."
+    }
+  }
+}

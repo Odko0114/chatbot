@@ -1,0 +1,52 @@
+# Sends the outreach emails (scripts/send-outreach.js): 15 new companies + reminders, weekdays.
+# Started at exactly 07:30 Finnish time by the QuoteBot server (server/outreach-trigger.js), because
+# GitHub's own timer is often hours late. The timer below is only a backup: the script never sends
+# more than 15 new emails per day, so running twice is safe.
+# A second job type: "inbox check" (inbox_only): reads answers and failure notices, sends nothing.
+# The server starts it every evening at 17:00, also on weekends.
+name: Send outreach emails
+run-name: ${{ inputs.inbox_only && 'Inbox check' || 'Send outreach emails' }}
+on:
+  workflow_dispatch:
+    inputs:
+      inbox_only:
+        description: 'Only read the inbox, send nothing'
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency: leads # never at the same time as the lead finder (both save leads.json)
+jobs:
+  send:
+    runs-on: ubuntu-latest
+    timeout-minutes: 75
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+      - run: npm ci
+      # OUTREACH_MODE: "test" = all emails go to the project Gmail only. "live" = companies.
+      - name: Send outreach emails
+        run: npm run outreach
+        env:
+          OUTREACH_MODE: live
+          OUTREACH_PER_DAY: 15
+          # Paused in this public copy. Needs GMAIL_* secrets to run.
+          OUTREACH_PAUSED: '1'
+          OUTREACH_INBOX_ONLY: ${{ inputs.inbox_only && '1' || '0' }}
+          PUBLIC_URL: https://quotebot-crp1.onrender.com
+          GMAIL_USER: ${{ secrets.GMAIL_USER }}
+          GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          SENDER_NAME: ${{ secrets.SENDER_NAME }}
+          SENDER_PHONE: ${{ secrets.SENDER_PHONE }}
+      - name: Save the list
+        if: always()
+        run: |
+          git config user.name "lead-finder"
+          git config user.email "lead-finder@users.noreply.github.com"
+          git add leads/leads.json
+          git diff --cached --quiet && exit 0
+          git commit -m "Outreach sent [skip ci] [skip render]"
+          git pull --rebase -X theirs origin main
+          git push origin HEAD:main

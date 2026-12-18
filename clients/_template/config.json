@@ -1,0 +1,37 @@
+{
+  "businessName": "FILL IN: Company name Oy",
+  "ownerName": "FILL IN: Owner's name",
+  "ownerEmail": "fill-in@example.fi",
+  "reminderHours": 24,
+  "brandColor": "#2563eb",
+  "allowedDomains": [
+    "FILL-IN.fi",
+    "www.FILL-IN.fi"
+  ],
+  "defaultLanguage": "fi",
+  "greeting": {
+    "fi": "Hei! 👋 Miten voin auttaa? Voin kertoa palveluistamme tai ottaa tarjouspyynnön vastaan.",
+    "sv": "Hej! 👋 Hur kan jag hjälpa? Jag kan berätta om våra tjänster eller ta emot en offertförfrågan.",
+    "en": "Hi! 👋 How can I help? I can tell you about our services or take a quote request."
+  },
+  "bookingLink": "",
+  "privacyPolicyUrl": "https://FILL-IN.fi/tietosuoja",
+  "monthlyMessageLimit": 2000,
+  "contact": {
+    "phone": "FILL IN",
+    "email": "fill-in@example.fi"
+  },
+  "demo": {
+    "isFictional": false,
+    "tagline": "FILL IN: one-line description for the demo page",
+    "address": "FILL IN: street, postcode, town",
+    "intro": "FILL IN: 1–2 short sentences under the headline",
+    "heroImage": "",
+    "logo": "",
+    "businessId": "",
+    "highlights": [
+      "FILL IN: 2–4 short true facts, e.g. Kotitalousvähennyskelpoinen",
+      "Vastuuvakuutettu"
+    ]
+  }
+}

@@ -1,0 +1,20 @@
+# Render "Blueprint": tells Render how to run QuoteBot.
+# Render reads this file automatically when you create a Blueprint from the GitHub repo.
+services:
+  - type: web
+    name: quotebot
+    runtime: node
+    region: frankfurt # EU, for GDPR
+    plan: free # free: sleeps when unused, and saved files are lost on restart
+    buildCommand: npm install
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: ANTHROPIC_API_KEY
+        sync: false # Render asks you for the value (secret, never stored in GitHub)
+      - key: AI_MODEL
+        value: claude-haiku-5-5
+      - key: NODE_VERSION
+        value: "22"
+      - key: OWNER_LINK_SECRET
+        generateValue: true # random secret for the owners' private page links

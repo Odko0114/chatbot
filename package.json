@@ -1,0 +1,33 @@
+{
+  "name": "quotebot",
+  "version": "0.1.0",
+  "description": "AI chat assistant that answers customer questions and catches quote requests for small local businesses.",
+  "main": "server/index.js",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server/index.js",
+    "dev": "node --watch server/index.js",
+    "chat": "node scripts/chat.js",
+    "test-chat": "node scripts/test-chat.js",
+    "new-client": "node scripts/new-client.js",
+    "report": "node scripts/report.js",
+    "owner-link": "node scripts/owner-link.js",
+    "admin-link": "node scripts/admin-link.js",
+    "remove-client": "node scripts/remove-client.js",
+    "test": "node --test tests/*.test.js",
+    "leads": "node scripts/find-leads.js",
+    "outreach": "node scripts/send-outreach.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.8.0",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "imapflow": "^2.11.0",
+    "mailparser": "^3.15.0",
+    "nodemailer": "^10.5.0",
+    "resend": "^6.38.0"
+  }
+}
